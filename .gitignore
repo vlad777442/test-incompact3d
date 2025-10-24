@@ -1,0 +1,13 @@
+# Output directories
+data/
+data.bp4/
+data.bp5/
+*.bp4/
+*.bp5/
+
+# Backup files
+*.bak
+*.i3d.bak
+
+# Log files
+*.log
